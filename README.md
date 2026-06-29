@@ -1,88 +1,428 @@
+# 📈 Stockinger - AI-Powered Stock Market Platform
 
+> An AI-powered stock market web application that enables users to explore real-time stock information, receive personalized investment insights, stay updated with daily market news, and manage their investment journey through a secure authentication system.
 
-**Full-Stack Developer | Stock Market Dashboard**
+---
 
-- Developed a full-stack stock market dashboard using Next.js, React, TypeScript, and MongoDB, serving 100+ daily users.
-- Engineered a personalized watchlist feature, enabling users to track and manage over 1,000 unique stocks in real time.
-- Integrated secure authentication and user profile management, reducing unauthorized access attempts by 95%.
-- Designed and implemented a responsive UI with 20+ reusable components, improving user engagement and retention.
-- Connected to external APIs (Finnhub, TradingView) to deliver up-to-date stock data with <1s latency for 5,000+ tickers.
-- Automated database health checks and error handling, decreasing downtime and connection issues by 80%.
-- Wrote and maintained 50+ TypeScript types and interfaces for robust, maintainable code.
-- Led the end-to-end deployment and documentation, accelerating onboarding for new developers by 50%.
+## 🌐 Live Demo
 
+🔗 **Live Website:** https://stock-market-xi-ruddy.vercel.app
 
-# Stock Market Dashboard
+## 💻 GitHub Repository
 
-A modern, full-stack stock market dashboard built with Next.js, TypeScript, React, and MongoDB. The app provides real-time stock data, personalized watchlists, authentication, and a clean, responsive UI.
+🔗 **GitHub:** https://github.com/Shobha0703/Stock-market
 
-## Features
+---
 
-- **User Authentication**: Sign up, sign in, and secure user sessions.
-- **Stock Search & Details**: Search for stocks, view detailed information, and see real-time data.
-- **Watchlist**: Add/remove stocks to a personal watchlist, persisted in MongoDB.
-- **Personalization**: Set investment goals, risk tolerance, preferred industries, and country.
-- **Responsive UI**: Built with custom React components and modern CSS for a seamless experience on all devices.
-- **Email Notifications**: (If enabled) Receive alerts and news about your watchlist.
-- **Serverless Functions**: API routes for authentication, stock data, and watchlist management.
-- **TypeScript**: End-to-end type safety for all code.
+# 📖 Overview
 
-## Tech Stack
+Stockinger is a modern full-stack stock market application built using **Next.js 15**, **Better Auth**, **MongoDB**, **Inngest**, **Gemini AI**, and **Finnhub API**.
 
-- **Frontend**: Next.js (App Router), React, TypeScript
-- **Backend**: Next.js API routes, Node.js
-- **Database**: MongoDB (with Mongoose ODM)
-- **Authentication**: Custom logic (can be extended with NextAuth.js)
-- **Styling**: Custom CSS, modern UI components
-- **Other**: React Hook Form, Sonner (notifications), TradingView widget integration
+The platform allows users to create an account, securely authenticate, search stocks, view real-time market information, receive AI-generated investment recommendations, and get personalized welcome emails after registration.
 
-## Project Structure
+The application demonstrates modern web development concepts including:
+
+* Authentication
+* Server Actions
+* Background Jobs
+* AI Integration
+* API Integration
+* Responsive UI
+* Email Automation
+* Production Deployment
+
+---
+
+# ✨ Features
+
+## 🔐 Authentication
+
+* Secure Sign Up
+* Secure Login
+* Logout
+* Session Management
+* Password Encryption
+* Better Auth Integration
+
+---
+
+## 👤 Personalized User Profile
+
+During registration users provide:
+
+* Full Name
+* Email
+* Password
+* Country
+* Investment Goal
+* Risk Tolerance
+* Preferred Industry
+
+This information is later used to personalize AI recommendations.
+
+---
+
+## 📊 Real-Time Stock Search
+
+Users can search stocks using company names or ticker symbols.
+
+Examples:
+
+* Apple (AAPL)
+* Tesla (TSLA)
+* Microsoft (MSFT)
+* NVIDIA (NVDA)
+
+Stock information includes:
+
+* Current Price
+* Company Name
+* Symbol
+* Exchange
+* Country
+* Currency
+
+Powered by **Finnhub API**.
+
+---
+
+## 🤖 AI Investment Insights
+
+The application uses **Google Gemini AI** to generate personalized investment suggestions based on user preferences.
+
+AI considers:
+
+* Risk tolerance
+* Investment goals
+* Preferred industries
+
+Example recommendations include:
+
+* Growth Stocks
+* Dividend Stocks
+* Technology Investments
+* Long-term Portfolio Suggestions
+
+---
+
+## 📰 Daily Market News
+
+Users receive AI-generated summaries of important stock market news.
+
+Features include:
+
+* Market Highlights
+* Company News
+* Investment Trends
+* AI Summary
+
+Background jobs are handled using **Inngest**.
+
+---
+
+## 📧 Automated Welcome Email
+
+After successful registration:
+
+* User receives a personalized welcome email.
+* AI generates a custom introduction.
+* Email includes a **Go to Dashboard** button.
+* Button redirects users directly to the deployed application.
+
+Powered by:
+
+* Inngest
+* Gemini AI
+* Nodemailer
+
+---
+
+## ⚡ Background Jobs
+
+Inngest is used for:
+
+* Welcome Email
+* AI Introduction Generation
+* Daily News Processing
+* Background Event Handling
+
+---
+
+## 📱 Fully Responsive Design
+
+Responsive across:
+
+* Desktop
+* Laptop
+* Tablet
+* Mobile
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+* Next.js 15
+* React 19
+* TypeScript
+* Tailwind CSS
+* Radix UI
+* React Hook Form
+* Lucide React
+
+---
+
+## Backend
+
+* Next.js Server Actions
+* Better Auth
+* MongoDB
+* Mongoose
+* Inngest
+
+---
+
+## APIs
+
+* Finnhub API
+* Google Gemini AI
+
+---
+
+## Email Service
+
+* Nodemailer
+* Gmail App Password
+
+---
+
+## Deployment
+
+* Vercel
+
+---
+
+# 📂 Project Structure
 
 ```
-components/         # Reusable UI and form components
-hooks/              # Custom React hooks
-lib/                # Utility functions, constants, and API logic
-app/                # Next.js app directory (pages, layouts, API routes)
-database/           # Mongoose models and connection logic
-middleware/         # Custom middleware (if any)
-public/             # Static assets (images, icons)
-scripts/            # Utility scripts (e.g., test-db.mjs)
-types/              # Global TypeScript types
-test/               # (If present) Test files
+app/
+components/
+lib/
+ ├── actions/
+ ├── better-auth/
+ ├── inngest/
+ ├── nodemailer/
+ ├── constants/
+ └── utils/
+
+models/
+
+public/
+
+types/
 ```
 
-## Getting Started
+---
 
-1. **Clone the repository:**
-	```sh
-	git clone <repo-url>
-	cd stock-market
-	```
-2. **Install dependencies:**
-	```sh
-	npm install
-	```
-3. **Set up environment variables:**
-	- Copy `.env.example` to `.env.local` and fill in your MongoDB URI and any API keys.
-4. **Run the development server:**
-	```sh
-	npm run dev
-	```
-5. **Test MongoDB connection:**
-	```sh
-	npm run test:db
-	```
+# 🚀 Getting Started
 
-## Resume-Ready Highlights
+## Clone Repository
 
-- **Full-Stack Development**: Designed and implemented a complete stock market dashboard with authentication, real-time data, and user personalization.
-- **Modern React & Next.js**: Leveraged the latest Next.js features (App Router, server components) and React best practices.
-- **TypeScript & Type Safety**: Ensured robust, maintainable code with TypeScript throughout the stack.
-- **MongoDB Integration**: Modeled and managed user and watchlist data with Mongoose.
-- **Custom UI/UX**: Built a clean, responsive interface with reusable components and modern design.
-- **API Integration**: Integrated with external stock APIs (e.g., Finnhub, TradingView) for real-time data.
-- **Testing & Scripts**: Included scripts for database testing and robust error handling.
+```bash
+git clone https://github.com/Shobha0703/Stock-market.git
+```
 
-## License
+---
 
-This project is for educational and demonstration purposes.
+## Navigate to Project
+
+```bash
+cd Stock-market
+```
+
+---
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+## Configure Environment Variables
+
+Create a `.env.local` file in the project root.
+
+```env
+DATABASE_URL=
+
+BETTER_AUTH_SECRET=
+BETTER_AUTH_URL=
+
+NEXT_PUBLIC_APP_URL=
+
+NEXT_PUBLIC_FINNHUB_API_KEY=
+
+GEMINI_API_KEY=
+
+NODEMAILER_EMAIL=
+NODEMAILER_PASSWORD=
+```
+
+---
+
+## Run Development Server
+
+```bash
+npm run dev
+```
+
+---
+
+## Run Inngest Dev Server
+
+```bash
+npx inngest-cli@latest dev
+```
+
+---
+
+Open:
+
+```
+http://localhost:3000
+```
+
+---
+
+# 📧 Email Workflow
+
+```
+User Registration
+        │
+        ▼
+Better Auth
+        │
+        ▼
+Inngest Event
+        │
+        ▼
+Gemini AI
+Generates Welcome Message
+        │
+        ▼
+Nodemailer
+        │
+        ▼
+Welcome Email Sent
+```
+
+---
+
+# 📰 Daily News Workflow
+
+```
+Scheduler
+      │
+      ▼
+Inngest
+      │
+      ▼
+Fetch Market News
+      │
+      ▼
+Gemini AI Summary
+      │
+      ▼
+Dashboard Update
+```
+
+---
+
+# 🔒 Authentication Flow
+
+```
+User
+ │
+ ▼
+Sign Up
+ │
+ ▼
+Better Auth
+ │
+ ▼
+MongoDB
+ │
+ ▼
+Create Session
+ │
+ ▼
+Dashboard
+```
+
+---
+
+# 🎯 Key Highlights
+
+* Secure Authentication
+* AI Powered Investment Insights
+* Real-Time Stock Search
+* Personalized User Experience
+* Automated Email Notifications
+* Background Job Processing
+* Daily Market News
+* Production Ready Deployment
+* Responsive UI
+* Clean Component-Based Architecture
+
+---
+
+# 📚 Concepts Demonstrated
+
+* Next.js App Router
+* Server Actions
+* Authentication
+* Authorization
+* MongoDB Integration
+* API Integration
+* AI Integration
+* Event-Driven Architecture
+* Background Jobs
+* Email Automation
+* Environment Variables
+* Production Deployment
+* Responsive Design
+
+---
+
+
+# 👩‍💻 Author
+
+**Shobha Goswami**
+
+GitHub: https://github.com/Shobha0703
+
+---
+
+# ⭐ Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub.
+
+---
+
+## 🙌 Acknowledgements
+
+* Next.js
+* React
+* Better Auth
+* MongoDB
+* Mongoose
+* Inngest
+* Google Gemini AI
+* Finnhub API
+* Nodemailer
+* Vercel
+* Tailwind CSS
+* Radix UI
