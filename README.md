@@ -16,7 +16,7 @@
 
 # 📖 Overview
 
-Stockinger is a modern full-stack stock market application built using **Next.js 15**, **Better Auth**, **MongoDB**, **Inngest**, **Gemini AI**, and **Finnhub API**.
+Stockinger is a modern full-stack stock market application built using **React.js**, **JWT**, **MongoDB**, **Inngest**, **Gemini AI**, and **Finnhub API**.
 
 The platform allows users to create an account, securely authenticate, search stocks, view real-time market information, receive AI-generated investment recommendations, and get personalized welcome emails after registration.
 
@@ -163,7 +163,6 @@ Responsive across:
 
 ## Frontend
 
-* Next.js 15
 * React 19
 * TypeScript
 * Tailwind CSS
@@ -175,8 +174,7 @@ Responsive across:
 
 ## Backend
 
-* Next.js Server Actions
-* Better Auth
+* JWT
 * MongoDB
 * Mongoose
 * Inngest
